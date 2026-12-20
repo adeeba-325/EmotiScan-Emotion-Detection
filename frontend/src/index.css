@@ -1,0 +1,42 @@
+:root {
+  --olive: #606C38;
+  --cream: #FEFAE0;
+  --sans: 'Segoe UI', Arial, sans-serif;
+
+  color: var(--olive);
+  background: var(--cream);
+  color-scheme: light;
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--cream);
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(96, 108, 56, 0.2);
+  color: var(--olive);
+}
+
+#root {
+  min-height: 100vh;
+}
